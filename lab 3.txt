@@ -1,0 +1,16 @@
+skill = input("Enter your interest (python/java/web): ")
+
+if skill == "python":
+    print("Recommended Course: Python Programming")
+elif skill == "java":
+    print("Recommended Course: Java Programming")
+elif skill == "web":
+    print("Recommended Course: Web Development")
+else:
+    print("No course found")
+
+
+output:
+
+Enter your interest (python/java/web): web
+Recommended Course: Web Development

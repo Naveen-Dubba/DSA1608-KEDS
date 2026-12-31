@@ -1,0 +1,16 @@
+knowledge = {
+    "Name": "Naveen",
+    "Age": 21,
+    "Department": "CSE",
+    "Skill": "Python"
+}
+
+for key, value in knowledge.items():
+    print(key, ":", value)
+
+
+OUTPUT:
+Name : Naveen
+Age : 21
+Department : CSE
+Skill : Python

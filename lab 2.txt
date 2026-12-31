@@ -1,0 +1,26 @@
+name = input("Enter your name: ")
+skill = input("Enter your skill: ")
+course = input("Enter your course: ")
+
+knowledge = {
+    "Name": name,
+    "Skill": skill,
+    "Course": course
+}
+
+print("\nCollected Knowledge:")
+for key, value in knowledge.items():
+    print(key, ":", value) 
+
+
+
+
+output:
+Enter your name: naveen
+Enter your skill: full stack developer
+Enter your course: python
+
+Collected Knowledge:
+Name : naveen
+Skill : full stack developer
+Course : python
